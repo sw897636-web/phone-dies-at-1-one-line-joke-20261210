@@ -8,10 +8,13 @@ An entry for the [Phone Dies at 1%: One-Line Joke Contest](https://make.fun/boun
 
 ## The joke
 
-> At 1%, my phone calmly said 'don't panic' — then died mid-sentence.
+> At 1%, my phone whispered, 'I've got plenty of—' and died.
 
-The phone, not its owner, is the one doing the reassuring — calmly insisting
-there is plenty of time left, right up until it dies mid-sentence.
+58 characters, 61 bytes (UTF-8, including the trailing newline).
+
+The phone, not its owner, is the one doing the reassuring — whispering a
+promise of plenty of time left, and getting cut off in the middle of the
+very promise it was making.
 
 ## How it works
 
